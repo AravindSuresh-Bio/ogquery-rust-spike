@@ -1,0 +1,18 @@
+# Large raw datasets and generated Zarr stores
+real_data/
+*.gz
+stores/
+
+# Python virtual environments and bytecode
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Rust / maturin build artifacts
+ogquery_rs/target/
+*.so
+*.whl
+.pytest_cache/

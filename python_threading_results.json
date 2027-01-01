@@ -1,0 +1,338 @@
+[
+  {
+    "config": "shipped_fused_1_blosc_on",
+    "threads": 12,
+    "peak_rss_mb": 162.8,
+    "results": {
+      "dense_10x100": {
+        "cold_ms": 42.26,
+        "warm_median_ms": 37.73,
+        "warm_min_ms": 37.42,
+        "warm_max_ms": 37.99,
+        "digest": "a2788cc267d933ca"
+      },
+      "dense_100x10": {
+        "cold_ms": 131.62,
+        "warm_median_ms": 124.43,
+        "warm_min_ms": 122.5,
+        "warm_max_ms": 134.43,
+        "digest": "d6113b4f97a78961"
+      },
+      "dense_phewas_1x256": {
+        "cold_ms": 6.03,
+        "warm_median_ms": 5.51,
+        "warm_min_ms": 5.42,
+        "warm_max_ms": 5.69,
+        "digest": "9520d41f67f1a3ae"
+      },
+      "dense_region_1000x100": {
+        "cold_ms": 6.89,
+        "warm_median_ms": 6.57,
+        "warm_min_ms": 6.24,
+        "warm_max_ms": 6.62,
+        "digest": "5f2fdbb173ee7083"
+      },
+      "dense_whole_col_200kx1": {
+        "cold_ms": 108.32,
+        "warm_median_ms": 101.22,
+        "warm_min_ms": 99.0,
+        "warm_max_ms": 107.42,
+        "digest": "6b5e048b3ac1bb53"
+      },
+      "ragged_16_analyses": {
+        "cold_ms": 25.9,
+        "warm_median_ms": 23.84,
+        "warm_min_ms": 21.61,
+        "warm_max_ms": 27.07,
+        "digest": "73218078fdbb60fd"
+      },
+      "ragged_full_z_scan": {
+        "cold_ms": 85.37,
+        "warm_median_ms": 36.54,
+        "warm_min_ms": 27.76,
+        "warm_max_ms": 47.83,
+        "digest": "d82718d0425a15a6"
+      }
+    }
+  },
+  {
+    "config": "fused_12_blosc_on",
+    "threads": 12,
+    "peak_rss_mb": 210.2,
+    "results": {
+      "dense_10x100": {
+        "cold_ms": 75.0,
+        "warm_median_ms": 72.13,
+        "warm_min_ms": 71.05,
+        "warm_max_ms": 72.82,
+        "digest": "a2788cc267d933ca"
+      },
+      "dense_100x10": {
+        "cold_ms": 321.22,
+        "warm_median_ms": 292.05,
+        "warm_min_ms": 284.32,
+        "warm_max_ms": 297.71,
+        "digest": "d6113b4f97a78961"
+      },
+      "dense_phewas_1x256": {
+        "cold_ms": 7.66,
+        "warm_median_ms": 5.18,
+        "warm_min_ms": 5.06,
+        "warm_max_ms": 5.75,
+        "digest": "9520d41f67f1a3ae"
+      },
+      "dense_region_1000x100": {
+        "cold_ms": 6.8,
+        "warm_median_ms": 6.38,
+        "warm_min_ms": 5.89,
+        "warm_max_ms": 6.38,
+        "digest": "5f2fdbb173ee7083"
+      },
+      "dense_whole_col_200kx1": {
+        "cold_ms": 202.48,
+        "warm_median_ms": 207.12,
+        "warm_min_ms": 206.31,
+        "warm_max_ms": 207.36,
+        "digest": "6b5e048b3ac1bb53"
+      },
+      "ragged_16_analyses": {
+        "cold_ms": 24.75,
+        "warm_median_ms": 23.79,
+        "warm_min_ms": 20.71,
+        "warm_max_ms": 25.01,
+        "digest": "73218078fdbb60fd"
+      },
+      "ragged_full_z_scan": {
+        "cold_ms": 64.02,
+        "warm_median_ms": 64.06,
+        "warm_min_ms": 62.5,
+        "warm_max_ms": 65.31,
+        "digest": "d82718d0425a15a6"
+      }
+    }
+  },
+  {
+    "config": "fused_12_blosc_off",
+    "threads": 12,
+    "peak_rss_mb": 206.3,
+    "results": {
+      "dense_10x100": {
+        "cold_ms": 73.43,
+        "warm_median_ms": 73.13,
+        "warm_min_ms": 67.07,
+        "warm_max_ms": 74.15,
+        "digest": "a2788cc267d933ca"
+      },
+      "dense_100x10": {
+        "cold_ms": 279.41,
+        "warm_median_ms": 280.59,
+        "warm_min_ms": 274.43,
+        "warm_max_ms": 283.15,
+        "digest": "d6113b4f97a78961"
+      },
+      "dense_phewas_1x256": {
+        "cold_ms": 9.0,
+        "warm_median_ms": 6.72,
+        "warm_min_ms": 6.37,
+        "warm_max_ms": 6.8,
+        "digest": "9520d41f67f1a3ae"
+      },
+      "dense_region_1000x100": {
+        "cold_ms": 7.77,
+        "warm_median_ms": 7.04,
+        "warm_min_ms": 6.76,
+        "warm_max_ms": 7.08,
+        "digest": "5f2fdbb173ee7083"
+      },
+      "dense_whole_col_200kx1": {
+        "cold_ms": 193.35,
+        "warm_median_ms": 190.14,
+        "warm_min_ms": 181.77,
+        "warm_max_ms": 200.49,
+        "digest": "6b5e048b3ac1bb53"
+      },
+      "ragged_16_analyses": {
+        "cold_ms": 20.54,
+        "warm_median_ms": 19.24,
+        "warm_min_ms": 17.13,
+        "warm_max_ms": 19.69,
+        "digest": "73218078fdbb60fd"
+      },
+      "ragged_full_z_scan": {
+        "cold_ms": 56.18,
+        "warm_median_ms": 55.35,
+        "warm_min_ms": 49.52,
+        "warm_max_ms": 64.76,
+        "digest": "d82718d0425a15a6"
+      }
+    }
+  },
+  {
+    "config": "batched_blosc_on",
+    "threads": 12,
+    "peak_rss_mb": 263.4,
+    "results": {
+      "dense_10x100": {
+        "cold_ms": 126.1,
+        "warm_median_ms": 118.92,
+        "warm_min_ms": 110.9,
+        "warm_max_ms": 121.9,
+        "digest": "a2788cc267d933ca"
+      },
+      "dense_100x10": {
+        "cold_ms": 580.45,
+        "warm_median_ms": 586.39,
+        "warm_min_ms": 564.64,
+        "warm_max_ms": 609.7,
+        "digest": "d6113b4f97a78961"
+      },
+      "dense_phewas_1x256": {
+        "cold_ms": 11.75,
+        "warm_median_ms": 10.58,
+        "warm_min_ms": 9.74,
+        "warm_max_ms": 10.6,
+        "digest": "9520d41f67f1a3ae"
+      },
+      "dense_region_1000x100": {
+        "cold_ms": 10.95,
+        "warm_median_ms": 11.55,
+        "warm_min_ms": 10.66,
+        "warm_max_ms": 11.71,
+        "digest": "5f2fdbb173ee7083"
+      },
+      "dense_whole_col_200kx1": {
+        "cold_ms": 416.53,
+        "warm_median_ms": 415.6,
+        "warm_min_ms": 409.53,
+        "warm_max_ms": 459.09,
+        "digest": "6b5e048b3ac1bb53"
+      },
+      "ragged_16_analyses": {
+        "cold_ms": 60.71,
+        "warm_median_ms": 57.67,
+        "warm_min_ms": 56.14,
+        "warm_max_ms": 65.43,
+        "digest": "73218078fdbb60fd"
+      },
+      "ragged_full_z_scan": {
+        "cold_ms": 127.08,
+        "warm_median_ms": 126.61,
+        "warm_min_ms": 116.53,
+        "warm_max_ms": 128.74,
+        "digest": "d82718d0425a15a6"
+      }
+    }
+  },
+  {
+    "config": "batched_blosc_off",
+    "threads": 12,
+    "peak_rss_mb": 260.6,
+    "results": {
+      "dense_10x100": {
+        "cold_ms": 113.76,
+        "warm_median_ms": 93.06,
+        "warm_min_ms": 92.04,
+        "warm_max_ms": 97.4,
+        "digest": "a2788cc267d933ca"
+      },
+      "dense_100x10": {
+        "cold_ms": 417.98,
+        "warm_median_ms": 392.08,
+        "warm_min_ms": 376.09,
+        "warm_max_ms": 419.24,
+        "digest": "d6113b4f97a78961"
+      },
+      "dense_phewas_1x256": {
+        "cold_ms": 9.4,
+        "warm_median_ms": 9.24,
+        "warm_min_ms": 8.83,
+        "warm_max_ms": 9.39,
+        "digest": "9520d41f67f1a3ae"
+      },
+      "dense_region_1000x100": {
+        "cold_ms": 10.57,
+        "warm_median_ms": 9.79,
+        "warm_min_ms": 9.34,
+        "warm_max_ms": 9.81,
+        "digest": "5f2fdbb173ee7083"
+      },
+      "dense_whole_col_200kx1": {
+        "cold_ms": 300.83,
+        "warm_median_ms": 300.98,
+        "warm_min_ms": 287.08,
+        "warm_max_ms": 322.56,
+        "digest": "6b5e048b3ac1bb53"
+      },
+      "ragged_16_analyses": {
+        "cold_ms": 65.4,
+        "warm_median_ms": 61.43,
+        "warm_min_ms": 58.0,
+        "warm_max_ms": 61.99,
+        "digest": "73218078fdbb60fd"
+      },
+      "ragged_full_z_scan": {
+        "cold_ms": 133.62,
+        "warm_median_ms": 124.83,
+        "warm_min_ms": 115.4,
+        "warm_max_ms": 135.75,
+        "digest": "d82718d0425a15a6"
+      }
+    }
+  },
+  {
+    "config": "threadpool_12_blosc_off",
+    "threads": 12,
+    "peak_rss_mb": 237.8,
+    "results": {
+      "dense_10x100": {
+        "cold_ms": 65.74,
+        "warm_median_ms": 56.93,
+        "warm_min_ms": 55.32,
+        "warm_max_ms": 57.2,
+        "digest": "a2788cc267d933ca"
+      },
+      "dense_100x10": {
+        "cold_ms": 220.74,
+        "warm_median_ms": 221.07,
+        "warm_min_ms": 218.58,
+        "warm_max_ms": 237.94,
+        "digest": "d6113b4f97a78961"
+      },
+      "dense_phewas_1x256": {
+        "cold_ms": 8.3,
+        "warm_median_ms": 7.56,
+        "warm_min_ms": 7.05,
+        "warm_max_ms": 7.56,
+        "digest": "9520d41f67f1a3ae"
+      },
+      "dense_region_1000x100": {
+        "cold_ms": 10.54,
+        "warm_median_ms": 9.53,
+        "warm_min_ms": 9.43,
+        "warm_max_ms": 9.63,
+        "digest": "5f2fdbb173ee7083"
+      },
+      "dense_whole_col_200kx1": {
+        "cold_ms": 229.96,
+        "warm_median_ms": 223.49,
+        "warm_min_ms": 217.65,
+        "warm_max_ms": 258.55,
+        "digest": "6b5e048b3ac1bb53"
+      },
+      "ragged_16_analyses": {
+        "cold_ms": 62.6,
+        "warm_median_ms": 60.34,
+        "warm_min_ms": 59.24,
+        "warm_max_ms": 67.31,
+        "digest": "73218078fdbb60fd"
+      },
+      "ragged_full_z_scan": {
+        "cold_ms": 83.69,
+        "warm_median_ms": 81.47,
+        "warm_min_ms": 77.67,
+        "warm_max_ms": 83.85,
+        "digest": "d82718d0425a15a6"
+      }
+    }
+  }
+]

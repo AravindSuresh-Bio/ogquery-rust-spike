@@ -1,0 +1,16 @@
+[package]
+name = "ogquery_rs"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[lib]
+name = "ogquery_rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.30", features = ["extension-module"] }
+numpy = "0.30"
+rayon = "1.10"
+zarrs = { version = "0.23", features = ["filesystem", "sharding", "blosc", "crc32c", "ndarray"] }
+ndarray = "0.17"
